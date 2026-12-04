@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Подтверждение эмайл | LALAFO</title>
+</head>
+<body>
+    <h1>LALAFO</h1>
+    <h2>Подтверждение электронной почты</h2>
+
+    <p>Мы отправили код на: {{ email }}</p>
+
+    {% if error %}
+        <p style="color: red;">{{ error }}</p>
+    {% endif %}
+
+    <form method="POST">
+        {% csrf_token %}
+
+        <label for="code">Введите шестизначный код:</label>
+
+        <input
+            type="text"
+            id="code"
+            name="code"
+            maxlength="6"
+            minlength="6"
+            pattern="[0-9]{6}"
+            placeholder="123456"
+            required
+        >
+
+        <button type="submit">Подтвердить</button>
+    </form>
+
+</body>
+</html>

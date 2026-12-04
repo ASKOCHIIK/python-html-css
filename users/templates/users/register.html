@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Регистрация | LALAFO</title>
+</head>
+<body>
+    <h1>Добро пожаловать в LALAFO</h1>
+
+    <h2>Создание аккаунта</h2>
+    {% if error %}
+    <p style="color: red;">{{ error }}</p>
+    {% endif %}
+
+    {% if success %}
+        <p style="color: green;">{{ success }}</p>
+    {% endif %}
+
+    <form method="POST">
+        {% csrf_token %}
+
+        <label for="email">Электронная почта</label>
+        <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="Введите ваш Email"
+            required
+        >
+
+        <button type="submit">Получить код</button>
+    </form>
+
+</body>
+</html>

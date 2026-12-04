@@ -12,6 +12,7 @@ https://docs.djangoproject.com/en/6.1/ref/settings/
 
 from pathlib import Path
 
+
 # Build paths inside the project like this: BASE_DIR / 'subdir'.
 BASE_DIR = Path(__file__).resolve().parent.parent
 
@@ -39,6 +40,7 @@ INSTALLED_APPS = [
     'django.contrib.messages',
     'django.contrib.staticfiles',
     'lalafo',
+    'users',
 ]
 
 MIDDLEWARE = [
@@ -77,7 +79,7 @@ WSGI_APPLICATION = 'config.wsgi.application'
 DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.sqlite3',
-        'NAME': BASE_DIR / 'db.sqlite3',
+        'NAME': BASE_DIR / 'db_new.sqlite3',
     }
 }
 
@@ -125,8 +127,52 @@ MEDIA_ROOT = BASE_DIR / 'media'
 # Email
 # https://docs.djangoproject.com/en/6.1/topics/email/#topic-email-configuration
 
+# MAILERS = {
+#     'default': { 'BACKEND': 'django.core.mail.backends.smtp.EmailBackend',
+#     'OPTIONS': { 'host': 'smtp.gmail.com',
+#     'port': 587,
+#     'use_tls': True,
+#     'username': 'askatkulmanov@gmail.com',
+#     'password': 'ielt uwsn uomn bhop',
+#         },
+#     },
+# }
+# DEFAULT_FROM_EMAIL = 'askatkulmanov@gmail.com'
+
 MAILERS = {
     'default': {
-        'BACKEND': 'django.core.mail.backends.console.EmailBackend',
+        'BACKEND': 'django.core.mail.backends.smtp.EmailBackend',
+        'OPTIONS': {
+            'host': 'smtp.gmail.com',
+            'port': 587,
+            'username': 'askatkulmanov1@gmail.com',
+            'password': 'ielt uwsn uomn bhop',
+            'use_tls': True,
+        },
     },
 }
+
+DEFAULT_FROM_EMAIL = 'askatkulmanov1@gmail.com'
+
+AUTH_USER_MODEL = 'users.CustomUser'
+
+# EMAIL_BACKEND = 'django.core.mail.backends.smtp.EmailBackend'
+# EMAIL_HOST = 'smtp.gmail.com'
+# EMAIL_PORT = 587
+# EMAIL_USE_TLS = True
+#
+# EMAIL_HOST_USER = 'askatkulmanov1@gmail.com'
+# EMAIL_HOST_PASSWORD = 'mzrl fzxf scap ywqn'
+# DEFAULT_FROM_EMAIL = EMAIL_HOST_USER
+
+# MAILERS = {
+#     'default': { 'BACKEND': 'django.core.mail.backends.smtp.EmailBackend',
+#         'OPTIONS': { 'host': 'smtp.gmail.com',
+#         'port': 587,
+#         'use_tls': True,
+#         'username': 'askatkulmanov1@gmail.com',
+#         'password': 'qtye bzfe lsbx hmxp',
+#                     },
+#                 },
+# }
+# DEFAULT_FROM_EMAIL = 'askatkulmanov1@gmail.com'

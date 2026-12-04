@@ -1,0 +1,89 @@
+[
+{
+  "model": "lalafo.category",
+  "pk": 1,
+  "fields": {
+    "title": "Транспорт",
+    "slug": "transport",
+    "image": "categories/images_3.jpeg"
+  }
+},
+{
+  "model": "lalafo.category",
+  "pk": 2,
+  "fields": {
+    "title": "Недвижимость",
+    "slug": "nedvizhimost",
+    "image": "categories/images_4.jpeg"
+  }
+},
+{
+  "model": "lalafo.category",
+  "pk": 3,
+  "fields": {
+    "title": "Дом и Сад",
+    "slug": "dom-i-sad",
+    "image": "categories/images_2.jpeg"
+  }
+},
+{
+  "model": "lalafo.category",
+  "pk": 4,
+  "fields": {
+    "title": "Услуги",
+    "slug": "uslugi",
+    "image": "categories/images_1.jpeg"
+  }
+},
+{
+  "model": "lalafo.category",
+  "pk": 5,
+  "fields": {
+    "title": "Личные Вещи",
+    "slug": "lichnye-veshi",
+    "image": "categories/images-2.jpeg"
+  }
+},
+{
+  "model": "lalafo.category",
+  "pk": 6,
+  "fields": {
+    "title": "umar",
+    "slug": "umar",
+    "image": "categories/Снимок_экрана_2026-10-27_в14.03.08.png"
+  }
+},
+{
+  "model": "lalafo.category",
+  "pk": 7,
+  "fields": {
+    "title": "UMOT",
+    "slug": "umot",
+    "image": "categories/Снимок_экрана_2026-10-27_в14.02.56.png"
+  }
+},
+{
+  "model": "lalafo.lalafo",
+  "pk": 1,
+  "fields": {
+    "name": "Iphone 17 pro MAX",
+    "description": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since 1966, when designers at Letraset and James Mosley, the librarian at St Bride Printing Library in London, took a 1914 Cicero translation and scrambled it to make dummy text for Letraset's Body Type sheets. It has survived not only many decades, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised thanks to these sheets and more recently with desktop publishing software like Aldus PageMaker and Microsoft Word including versions of Lorem Ipsum.",
+    "price": "95001.51",
+    "new_old": true,
+    "created": "2026-11-20T07:13:17.754Z",
+    "category": null
+  }
+},
+{
+  "model": "lalafo.lalafo",
+  "pk": 2,
+  "fields": {
+    "name": "KIA K5",
+    "description": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since 1966, when designers at Letraset and James Mosley, the librarian at St Bride Printing Library in London, took a 1914 Cicero translation and scrambled it to make dummy text for Letraset's Body Type sheets. It has survived not only many decades, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised thanks to these sheets and more recently with desktop publishing software like Aldus PageMaker and Microsoft Word including versions of Lorem Ipsum.",
+    "price": "890000.00",
+    "new_old": false,
+    "created": "2026-11-20T07:46:05.301Z",
+    "category": 1
+  }
+}
+]
